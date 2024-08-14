@@ -17,3 +17,6 @@ If you have interesting ideas and the time to contribute to the project, I would
 3. Make your changes and submit a pull request (PR).
 While this may not be the most efficient way, I am open to suggestions regarding the order of contributions. Please let me know if you have any questions or need further guidance.
 
+A room in [Gitter](https://matrix.to/#/#pytmbot:gitter.im) is available for discussing development issues and the work of PyTMbot.
+
+
